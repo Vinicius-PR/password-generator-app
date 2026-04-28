@@ -1,0 +1,32 @@
+/* hide native checkbox */
+.checkbox {
+  display: none;
+}
+
+/* custom box */
+.custom-checkbox {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--green-200);
+  display: inline-block;
+  position: relative;
+  cursor: pointer;
+}
+
+/* checked state */
+.checkbox:checked + .custom-checkbox {
+  background: var(--green-200);
+}
+
+/* checkmark */
+.checkbox:checked + .custom-checkbox::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  background: url('../../assets/images/icon-check.svg') no-repeat center;
+  background-size: cover;
+  transform: translate(-50%, -50%);
+}

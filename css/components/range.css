@@ -1,0 +1,59 @@
+.length-input {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 100%;
+  height: 8px;
+  background: var(--grey-850);
+  cursor: pointer;
+}
+
+/* Chrome, Edge, Safari */
+.length-input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 28px;
+  height: 28px;
+  background: var(--grey-200);
+  border-radius: 50%;
+  cursor: pointer;
+  margin-top: -10px;
+  transition: all 0.1s ease;
+}
+
+/* Firefox */
+.length-input::-moz-range-thumb {
+  width: 28px;
+  height: 28px;
+  background: var(--grey-200);
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  margin-top: -10px;
+  transition: all 0.1s ease;
+}
+
+.length-input:hover::-webkit-slider-thumb {
+  background: var(--grey-850);
+  border: 2px solid var(--green-200);
+}
+
+.length-input:hover::-moz-range-thumb {
+  background: var(--grey-850);
+  border: 2px solid var(--green-200);
+}
+
+.length-input::-webkit-slider-runnable-track {
+  height: 8px;
+  background: transparent;
+}
+
+/* Firefox */
+.length-input::-moz-range-progress {
+  background: var(--green-200); /* left side */
+  height: 8px;
+}
+
+.length-input::-moz-range-track {
+  height: 8px;
+  background: var(--grey-850);
+}
