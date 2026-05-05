@@ -2,6 +2,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  background-color: var(--grey-850);
 
   padding: var(--spacing-200) var(--spacing-400);
 }
