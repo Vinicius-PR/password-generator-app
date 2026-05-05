@@ -146,21 +146,25 @@ function generatePassword() {
   let password = ''
 
   if (hasUppercase) {
+    // guarantee at least one uppercase char
     password += uppercaseChars[Math.floor(Math.random() * uppercaseChars.length)]
     allChars += uppercaseChars
   }
 
   if (hasLowercase) {
+    // guarantee at least one lowercase char
     password += lowercaseChars[Math.floor(Math.random() * lowercaseChars.length)]
     allChars += lowercaseChars
   }
 
   if (hasNumbers) {
+    // guarantee at least one number char
     password += numberChars[Math.floor(Math.random() * numberChars.length)]
     allChars += numberChars
   }
 
   if (hasSymbols) {
+    // guarantee at least one symbol char
     password += symbolChars[Math.floor(Math.random() * symbolChars.length)]
     allChars += symbolChars
   }
