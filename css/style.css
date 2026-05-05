@@ -64,6 +64,10 @@ main {
   background: transparent;
 }
 
+.password-result-text.error {
+  color: var(--red-500)
+}
+
 .password-result-text::placeholder {
   color: var(--grey-700);
 }
@@ -166,6 +170,10 @@ main {
 
 @media (max-width: 23.5em) { /* 376px */
   .password-control {
+    padding: var(--spacing-200);
+  }
+
+  .password-result {
     padding: var(--spacing-200);
   }
   
