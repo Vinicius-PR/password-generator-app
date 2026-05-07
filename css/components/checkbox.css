@@ -1,6 +1,8 @@
 /* hide native checkbox */
 .checkbox {
-  display: none;
+  /* display: none; */
+  opacity: 0;
+  position: absolute;
 }
 
 /* custom box */
@@ -11,6 +13,11 @@
   display: inline-block;
   position: relative;
   cursor: pointer;
+}
+
+/* focus state */
+.checkbox:focus + .custom-checkbox {
+  outline: 2px solid var(--green-200); 
 }
 
 /* checked state */

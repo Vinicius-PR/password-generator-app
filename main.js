@@ -81,17 +81,16 @@ function setStrengthIndicator(strength) {
   }
 }
 
-function copyToClipboard() {
+async function copyToClipboard() {
   const password = passwordResult.value
   if (password && !passwordResult.classList.contains('error')) {
-    navigator.clipboard.writeText(password)
-      .then(() => {
-        copyMessage.classList.add('clicked')
-      })
-      .catch(err => {
-        copyMessage.classList.remove('clicked')
-        console.error('Failed to copy: ', err)
-      })
+    try {
+      await navigator.clipboard.writeText(password)
+      copyMessage.classList.add('clicked')
+    } catch (err) {
+      copyMessage.classList.remove('clicked')
+      console.error('Failed to copy: ', err)
+    }
   }
 }
 
@@ -181,8 +180,9 @@ function generatePassword() {
     password += allChars[randomIndex]
   }
 
-  passwordResult.value = shuffleString(password)
-  getPasswordStrength(password)
+  const passwordShuffled = shuffleString(password)
+  passwordResult.value = passwordShuffled
+  getPasswordStrength(passwordShuffled)
 }
 
 generateBtn.addEventListener('click', generatePassword)
